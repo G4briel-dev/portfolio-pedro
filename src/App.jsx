@@ -81,7 +81,7 @@ export default function App() {
           <div className="social-links">
             <a href="https://github.com/G4briel-dev" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={18} /></a>
             <a href="https://www.linkedin.com/in/pedro-gabriel77/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={18} /></a>
-            <a href="mailto:contato@seudominio.com" aria-label="Enviar e-mail"><Mail size={18} /></a>
+            <a href="mailto:htmlbiel.2@gmail.com" aria-label="Enviar e-mail"><Mail size={18} /></a>
           </div>
           <div className="availability"><span className="status-dot" /> Aberto a oportunidades</div>
           <small>© {new Date().getFullYear()} Pedro Gabriel</small>
